@@ -1,27 +1,27 @@
 class Chanto < Formula
   desc "Fast, lean coding agent for your terminal"
   homepage "https://chanto.sh"
-  version "0.1.28"
+  version "0.1.29"
   license "Apache-2.0"
 
   on_macos do
     on_arm do
       url "https://github.com/chanto-sh/chanto/releases/download/v#{version}/chanto-v#{version}-aarch64-apple-darwin.tar.gz"
-      sha256 "f792126a93239560799cebbffabcb4f6f150b1dc34d3ad7d7a54cb1974e2ca07"
+      sha256 "e91077226053b8b797066254ac0ea434efed0f1de373e309980599b6cd894599"
     end
     on_intel do
       url "https://github.com/chanto-sh/chanto/releases/download/v#{version}/chanto-v#{version}-x86_64-apple-darwin.tar.gz"
-      sha256 "ad019fc5cedddcae38ec8f1dbb3ebe035c7f5ba17e4b9c5dbf39994308f04a45"
+      sha256 "da4dddc920fe829284f59caa438d33c83bc37321a72ac1e85515595a29cccc40"
     end
   end
   on_linux do
     on_arm do
       url "https://github.com/chanto-sh/chanto/releases/download/v#{version}/chanto-v#{version}-aarch64-unknown-linux-musl.tar.gz"
-      sha256 "8bdd772b4cbcc6d7c63d2095e625cd2368b085d4df66eeed6702871ffeeb462e"
+      sha256 "75b4c46b984f50502ebc53d0593aae549d5b6e7d79e7e6e0aee99124a8775c0e"
     end
     on_intel do
       url "https://github.com/chanto-sh/chanto/releases/download/v#{version}/chanto-v#{version}-x86_64-unknown-linux-musl.tar.gz"
-      sha256 "33588ae176fe252128f3759a35fbd6c4e0eb8f1fe510ac5a554b59852606673d"
+      sha256 "4f8cdd9c872f9857619fb4a76396bdf2740d412af189725b1697ffb24169a37c"
     end
   end
 
